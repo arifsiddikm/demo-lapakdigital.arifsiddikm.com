@@ -1,0 +1,2 @@
+{{-- Partial: navbar user menu — include di app.blade.php --}}
+{{-- NOTE: @{{ }} bukan error, itu Blade escape untuk literal {{ }} --}}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225">
+  <rect width="400" height="225" fill="#f0fdf4"/>
+  <rect x="155" y="62" width="90" height="72" rx="10" fill="#dcfce7" stroke="#bbf7d0" stroke-width="1.5"/>
+  <path d="M175 82h50M175 95h50M175 108h34" stroke="#86efac" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="200" y="165" text-anchor="middle" font-family="'DM Sans',sans-serif" font-size="12" fill="#4ade80" font-weight="600">Produk Digital</text>
+</svg>
